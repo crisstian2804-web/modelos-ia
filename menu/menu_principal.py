@@ -3,6 +3,8 @@ from src.modelos.modelo_local import ModeloLocal
 from src.modelos.modelo_google import ModeloGoogle
 from src.modelos.modelo_groq import ModeloGroq
 from src.modelos.modelo_phi4 import  ModeloPhi4
+from src.modelos.promt_01 import Promt_01  
+from src.modelos.promt_02 import Promt_02
 import os   
 from rich.console import Console
 from rich.markdown import Markdown
@@ -26,6 +28,9 @@ class MenuPrincipal():
         print("1. Modelo Google API KEY")
         print("2. Modelo Groq API KEY")
         print("3. Modelo Local")
+        print("4. Modelo Phi4 API KEY")
+        print("5. Promt clasico")
+        print("6. Promt 02")
         print("0. salir")
 
     def ejecutar_opcion(self):
@@ -46,7 +51,7 @@ class MenuPrincipal():
                 modelo_groq=ModeloGroq()
                 promt=input("Ingrese su promt:")
                 respuesta=modelo_groq.generar_respuesta(promt)
-                print("respuesta del modelo groq: ")
+                print("respuesta del modelo groq ")
                 #print(respuesta)
                 self.console.print(Markdown(respuesta))
 
@@ -63,6 +68,20 @@ class MenuPrincipal():
                 promt=input("Ingrese su promt:")
                 respuesta=modelo_local.generar_respuesta(promt)
                 print("respuesta del modelo local: ")
+                #print(respuesta)
+                self.console.print(Markdown(respuesta))
+
+            elif self.opcion=="5":
+                promt_01=Promt_01()
+                respuesta=promt_01.generar_respuesta()
+                print("respuesta del promt basico: ")
+                #print(respuesta)
+                self.console.print(Markdown(respuesta))
+
+            elif self.opcion=="6":
+                promt_02=Promt_02()
+                respuesta=promt_02.generar_respuesta()
+                print("respuesta del promt 02: ")
                 #print(respuesta)
                 self.console.print(Markdown(respuesta))
 
