@@ -5,6 +5,8 @@ from src.modelos.modelo_groq import ModeloGroq
 from src.modelos.modelo_phi4 import  ModeloPhi4
 from src.modelos.promt_01 import Promt_01  
 from src.modelos.promt_02 import Promt_02
+from src.modelos.modelo_roles import Promt_Roles
+from src.modelos.modelo_conectar import Promt_Conexion
 import os   
 from rich.console import Console
 from rich.markdown import Markdown
@@ -31,6 +33,8 @@ class MenuPrincipal():
         print("4. Modelo Phi4 API KEY")
         print("5. Promt clasico")
         print("6. Promt 02")
+        print("7. Modelo Roles")
+        print("8. Modelo Conectar")
         print("0. salir")
 
     def ejecutar_opcion(self):
@@ -82,6 +86,20 @@ class MenuPrincipal():
                 promt_02=Promt_02()
                 respuesta=promt_02.generar_respuesta()
                 print("respuesta del promt 02: ")
+                #print(respuesta)
+                self.console.print(Markdown(respuesta))
+
+            elif self.opcion=="7":
+                modelo_roles=Promt_Roles()
+                respuesta=modelo_roles.generar_respuesta()
+                print("respuesta del promt roles: ")
+                #print(respuesta)
+                self.console.print(Markdown(respuesta))
+
+            elif self.opcion=="8":
+                modelo_conectar=Promt_Conexion()
+                respuesta=modelo_conectar.generar_respuesta()
+                print("respuesta del promt conectar: ")
                 #print(respuesta)
                 self.console.print(Markdown(respuesta))
 
