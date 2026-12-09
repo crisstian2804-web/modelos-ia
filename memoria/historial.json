@@ -1,0 +1,24 @@
+{
+    "historial": [
+        {
+            "rol": "system",
+            "contenido": "Eres un asistente que responde en español."
+        },
+        {
+            "rol": "user",
+            "contenido": "mi nombre es cristian ayala y estuidio ico en el 6 cuatrimestre"
+        },
+        {
+            "rol": "assistant",
+            "contenido": "¡Hola Cristian Ayala! Estarás cursando el cuatrimestre 6 de tu programa de I.C.O. (Ingeniería en Computación y Objetos). ¿Te gustaría saber algo más sobre tu cuatrimestre o tienes alguna pregunta específica sobre tu programa de estudios?"
+        },
+        {
+            "rol": "user",
+            "contenido": "quien soy y que estudio"
+        },
+        {
+            "rol": "assistant",
+            "contenido": "Según lo que has mencionado, eres Cristian Ayala y estás estudiando Ingeniería en Computación y Objetos (I.C.O.) en el cuatrimestre 6. \n\nLa Ingeniería en Computación y Objetos es una carrera que combina conocimientos de informática y diseño, enfocándose en la creación de software y aplicaciones que interactúan de manera natural con los usuarios. Este programa suele dividirse en diferentes módulos o cuatrimestres, cada uno con su propio enfoque y materiales de estudio.\n\nEn tu cuatrimestre 6, probablemente estarías avanzando en temas avanzados relacionados con la programación, diseño de interfaces de usuario, o bien podrías estar trabajando en proyectos de grado que combinan estos conocimientos para crear soluciones de software complejas.\n\nSi necesitas más información específica sobre tu programa de estudios o quieres discutir algún tema en particular, estaré encantado de ayudarte."
+        }
+    ]
+}

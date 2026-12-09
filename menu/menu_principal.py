@@ -7,6 +7,10 @@ from src.modelos.promt_01 import Promt_01
 from src.modelos.promt_02 import Promt_02
 from src.modelos.modelo_roles import Promt_Roles
 from src.modelos.modelo_conectar import Promt_Conexion
+from src.modelos.modelo_sinmemoria import ModeloSinMemoria
+from src.modelos.modelo_conmemoria import ModeloConMemoria
+from src.modelos.modelo_json import ModeloMemoriaJSON 
+from src.modelos.modelo_persistencia_ajuste import ModeloConPersistencia
 import os   
 from rich.console import Console
 from rich.markdown import Markdown
@@ -35,6 +39,10 @@ class MenuPrincipal():
         print("6. Promt 02")
         print("7. Modelo Roles")
         print("8. Modelo Conectar")
+        print("9. Modelo Sin Memoria")
+        print("10. Modelo Con Memoria")
+        print("11. Modelo JSON")
+        print("12. Modelo Persistencia Ajuste")
         print("0. salir")
 
     def ejecutar_opcion(self):
@@ -102,6 +110,23 @@ class MenuPrincipal():
                 print("respuesta del promt conectar: ")
                 #print(respuesta)
                 self.console.print(Markdown(respuesta))
+
+
+            elif self.opcion=="9":
+               modelo_sinmemoria=ModeloSinMemoria()
+               modelo_sinmemoria.generar_respuesta()
+
+            elif self.opcion=="10":
+                modelo_conmemoria=ModeloConMemoria()
+                modelo_conmemoria.generar_respuesta()  
+
+            elif self.opcion=="11":
+                modelo_json=ModeloMemoriaJSON()
+                modelo_json.generar_respuesta() 
+
+            elif self.opcion=="12":
+                modelo_persistencia=ModeloConPersistencia()
+                modelo_persistencia.generar_respuesta()
 
             elif self.opcion=="0":
                 print("Saliendo del programa...")

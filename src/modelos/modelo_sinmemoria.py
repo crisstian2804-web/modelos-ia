@@ -1,0 +1,17 @@
+from langchain_ollama import ChatOllama
+
+class ModeloSinMemoria:
+    def __init__(self):
+        self.modelo = ChatOllama(model="qwen2.5:3b", temperature=0.1)
+
+    def generar_respuesta(self):
+        respuesta1 = self.modelo.invoke("Mi nombre es Cristian Ayala")
+        print("respuesta del la primera pregunta: ")
+        print(respuesta1.text)
+        print("--------------------------------- ")
+
+        respuesta2= self.modelo.invoke("¿Cual es mi nombre?")
+        print(respuesta2.text)
+        print("--------------------------------- ")
+    
+    

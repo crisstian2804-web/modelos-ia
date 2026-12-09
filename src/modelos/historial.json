@@ -1,0 +1,185 @@
+[
+    {
+        "type": "system",
+        "data": {
+            "content": "Eres un asistente que responde en español.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "soy crsitian y estudio en udl torreslanda",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "¡Eso suena genial! Estudiar en la UDL Torreslanda es una excelente oportunidad para tu formación académica. Si tienes alguna pregunta sobre temas cristianos o si necesitas ayuda con algún tema relacionado con tu estudio, estaré encantado de intentar ayudarte. ¿Hay algún tema específico sobre el que te gustaría hablar?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:42:07.3034241Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 11938205100,
+                "load_duration": 5286311500,
+                "prompt_eval_count": 39,
+                "prompt_eval_duration": 737796000,
+                "eval_count": 79,
+                "eval_duration": 5896831000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cb-79d7-7580-b0aa-7df39a5089db-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 39,
+                "output_tokens": 79,
+                "total_tokens": 118
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "como me llamo y donde estudio",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Me has mencionado que eres cristiano y estudias en la UDL Torreslanda. Por lo que sé, parece que tu nombre es Cristian y que estás estudiando en la Universidad de Las Palmas de Gran Canaria (UDL) Torreslanda.",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:44:02.5753796Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 5736879000,
+                "load_duration": 48228300,
+                "prompt_eval_count": 134,
+                "prompt_eval_duration": 1069781000,
+                "eval_count": 60,
+                "eval_duration": 4561262000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6cd-5463-7981-a2be-59c35fe598c3-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 134,
+                "output_tokens": 60,
+                "total_tokens": 194
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "mi carrera es ICO",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Entiendo que estás estudiando la Carrera de Ingeniería en Computación y Objetos (ICO). ¿En qué país te encuentras y en qué institución educativa estás cursando esta carrera? Esto podría proporcionar más contexto sobre tu situación académica.",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:44:56.1195233Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 5715666200,
+                "load_duration": 29282100,
+                "prompt_eval_count": 105,
+                "prompt_eval_duration": 1549240000,
+                "eval_count": 60,
+                "eval_duration": 4094473000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6ce-25de-78f1-a4e9-d67aff2af5b0-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 105,
+                "output_tokens": 60,
+                "total_tokens": 165
+            }
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "quien soy donde estudio y cual es mi carrera",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "Lamento la confusión, pero parece que hay un malentendido. No puedo determinar quién eres, dónde estás estudiando ni qué es tu carrera sin información adicional. Si puedes proporcionar más detalles, estaré encantado de ayudarte a aclarar tu situación. ¿Podrías decirme en qué país te encuentras, en qué institución educativa estás estudiando y qué es tu carrera específica?",
+            "additional_kwargs": {},
+            "response_metadata": {
+                "model": "qwen2.5:3b",
+                "created_at": "2026-11-04T13:45:30.6652274Z",
+                "done": true,
+                "done_reason": "stop",
+                "total_duration": 8304581000,
+                "load_duration": 15448100,
+                "prompt_eval_count": 108,
+                "prompt_eval_duration": 1568282000,
+                "eval_count": 97,
+                "eval_duration": 6700402000,
+                "logprobs": null,
+                "model_name": "qwen2.5:3b",
+                "model_provider": "ollama"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a1a6ce-a282-7232-aadc-165308e5632d-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+                "input_tokens": 108,
+                "output_tokens": 97,
+                "total_tokens": 205
+            }
+        }
+    }
+]
